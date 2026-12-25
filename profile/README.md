@@ -4,7 +4,7 @@
 
 | Project | What it does |
 |---|---|
-| **[PhotonTest](https://github.com/photon-research/photontest)** | Backtest all your trading strategies in one account, then trade them on the same engine. Scripts or Python, a fast Rust core, a desktop app and an MCP server for AI agents. Free, MIT. |
+| **[PhotonTest](https://github.com/photon-research/photontest)** | Backtest all your trading strategies in one account, with robustness tests, a fast Rust core, a desktop app and an MCP server for AI agents. Free, MIT. PhotonLive Pro then trades them on the same engine. |
 | **[PhotonData](https://github.com/photon-research/photondata)** | Downloads market prices to your own disk and reads them with one Python API. Free, MIT. |
 | **[Backtester torture test](https://github.com/photon-research/backtest-torture-test)** | 28 tiny backtests with the right answer worked out by hand. See which ones your backtester gets wrong. |
 
